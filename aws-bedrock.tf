@@ -29,9 +29,9 @@ resource "aws_iam_user_policy" "opencode_ergo" {
         Resource = local.opencode_ergo_profile_arn
       },
       {
-        Sid      = "AllowErgoDestinationOnlyThroughProfile"
-        Effect   = "Allow"
-        Action   = local.opencode_ergo_actions
+        Sid    = "AllowErgoDestinationOnlyThroughProfile"
+        Effect = "Allow"
+        Action = local.opencode_ergo_actions
         Resource = [
           "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0",
           "arn:aws:bedrock:us-east-2::foundation-model/amazon.ergo-1.0",
